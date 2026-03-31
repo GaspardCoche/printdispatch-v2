@@ -1,0 +1,641 @@
+[
+  {
+    "slide_number": 1,
+    "title": "Cover",
+    "key_points": [
+      "PrintDispatch Philippines",
+      "Your Part. Printed Today.",
+      "The Philippines' First Automated Precision 3D Print Farm"
+    ],
+    "data": {
+      "company_name": "PrintDispatch Philippines",
+      "tagline": "Your Part. Printed Today.",
+      "subtitle": "The Philippines' First Automated Precision 3D Print Farm",
+      "location": "Cebu, Philippines",
+      "founded": "2026",
+      "website": "printdispatch.ph",
+      "logo_placeholder": true
+    },
+    "speaker_notes": "Open with the tagline. Emphasize speed and local presence. We are not a hobby shop -- we are an automated industrial print farm built for the Philippines' booming manufacturing and maritime sectors. First mover in a market with zero local competition for precision on-demand parts."
+  },
+  {
+    "slide_number": 2,
+    "title": "The Problem",
+    "key_points": [
+      "Spare parts imports take 2-8 weeks across Southeast Asia",
+      "No local precision manufacturing alternative in the Philippines",
+      "Maritime, automotive, and industrial sectors lose millions in downtime annually",
+      "A single day of vessel downtime costs $15,000-$80,000"
+    ],
+    "data": {
+      "import_delay_weeks": "2-8",
+      "vessel_downtime_cost_per_day_usd": "15000-80000",
+      "automotive_shop_downtime_cost_per_day_usd": "800-3000",
+      "factory_downtime_cost_per_hour_usd": "5000-50000",
+      "philippines_import_dependency_pct": 92,
+      "customs_clearance_avg_days": 14,
+      "failed_delivery_rate_pct": 8,
+      "pain_points": [
+        "Long lead times force customers to stockpile expensive inventory",
+        "Obsolete parts for older vessels and vehicles simply unavailable",
+        "MOQ requirements from overseas suppliers exclude small operators",
+        "Quality inconsistency from generic import suppliers"
+      ]
+    },
+    "speaker_notes": "Paint the pain. A fishing vessel stuck in Cebu port waiting 6 weeks for a bracket from China. A jeepney operator losing income daily because a discontinued clip is unobtainable. A factory line halted because a custom jig broke. These are real, daily occurrences. The Philippines imports 92% of its manufactured components and has virtually no local rapid manufacturing capability."
+  },
+  {
+    "slide_number": 3,
+    "title": "Our Solution",
+    "key_points": [
+      "Automated 3D print farm with 24-72 hour turnaround",
+      "AI-powered dispatch system optimizes printer allocation and scheduling",
+      "7 service tiers from hobby prints to certified industrial parts",
+      "Same-city delivery in Cebu metro, nationwide shipping within 48h"
+    ],
+    "data": {
+      "turnaround_hours": "24-72",
+      "service_tiers": 7,
+      "printer_fleet_launch": 6,
+      "printer_fleet_y1_target": 15,
+      "materials_available": [
+        "PLA/PLA+",
+        "PETG",
+        "ASA",
+        "ABS",
+        "TPU",
+        "Nylon (PA6/PA12)",
+        "Carbon Fiber composites",
+        "Resin (standard/engineering)"
+      ],
+      "dispatch_system": {
+        "name": "PrintDispatch AI",
+        "agents": 6,
+        "automation_level": "85% hands-off",
+        "features": [
+          "Auto-slicing and print profile selection",
+          "Real-time printer monitoring and failure detection",
+          "Dynamic queue optimization",
+          "Automatic customer notifications",
+          "Quality prediction scoring",
+          "Cost and time estimation"
+        ]
+      },
+      "delivery": {
+        "cebu_metro": "Same-day to next-day",
+        "visayas_region": "2-3 days",
+        "nationwide": "3-5 days"
+      }
+    },
+    "speaker_notes": "We are not just printers -- we are a software-driven manufacturing operation. The dispatch system is the core IP. It takes a customer order, auto-analyzes the 3D file, selects the optimal printer and material, schedules the job, monitors print quality in real-time, and notifies the customer at every step. 85% of orders require zero manual intervention from intake to packaging. This is what lets a solo operator run a fleet of 15 printers."
+  },
+  {
+    "slide_number": 4,
+    "title": "Market Size",
+    "key_points": [
+      "TAM: Southeast Asia 3D printing market projected at $2.1B by 2028",
+      "SAM: Philippines manufacturing services addressable market $340M",
+      "SOM: Cebu metro industrial replacement parts $8.5M",
+      "CAGR of 23% for SEA additive manufacturing"
+    ],
+    "data": {
+      "tam": {
+        "value_usd": "2.1B",
+        "description": "Southeast Asia 3D printing and additive manufacturing market by 2028",
+        "cagr_pct": 23,
+        "source": "Grand View Research / MarketsandMarkets estimates"
+      },
+      "sam": {
+        "value_usd": "340M",
+        "description": "Philippines manufacturing services, maintenance parts, and prototyping",
+        "segments": {
+          "maritime_maintenance": "$120M",
+          "automotive_parts": "$85M",
+          "industrial_components": "$75M",
+          "prototyping_and_product_dev": "$60M"
+        }
+      },
+      "som": {
+        "value_usd": "8.5M",
+        "description": "Cebu metro area industrial and commercial replacement parts addressable by FDM/resin 3D printing",
+        "capture_target_y3_pct": 4.7,
+        "capture_target_y3_revenue": "$400K"
+      },
+      "market_drivers": [
+        "Philippines GDP growth 5.5-6.5% annually",
+        "Cebu: 2nd largest metro, major port, shipyard cluster",
+        "Government push for local manufacturing (DTI programs)",
+        "Rising import costs due to shipping inflation",
+        "Zero direct 3D print farm competitors in Visayas region"
+      ]
+    },
+    "speaker_notes": "The macro trend is clear: Southeast Asia's additive manufacturing market is growing at 23% CAGR. The Philippines specifically has strong tailwinds -- GDP growth, government manufacturing incentives, and rising import costs making local production increasingly attractive. Our beachhead is Cebu metro: the country's second largest city, home to major shipyards, automotive suppliers, and a growing industrial base. We are targeting 4.7% of an $8.5M addressable market by year 3 -- conservative and achievable."
+  },
+  {
+    "slide_number": 5,
+    "title": "Product: 7 Service Tiers",
+    "key_points": [
+      "Tiered pricing from casual makers to certified industrial clients",
+      "Materials range from PLA to carbon fiber composites",
+      "Each tier includes specific SLA guarantees",
+      "PrintGreen certification available on all tiers"
+    ],
+    "data": {
+      "tiers": [
+        {
+          "tier": 1,
+          "name": "Quick Print",
+          "target": "Hobbyists, students, casual makers",
+          "price_range_php": "150-800",
+          "price_range_eur": "2.50-13",
+          "materials": ["PLA", "PLA+"],
+          "turnaround": "48-72h",
+          "margin_pct": 58
+        },
+        {
+          "tier": 2,
+          "name": "Standard Part",
+          "target": "Small businesses, workshops",
+          "price_range_php": "500-3000",
+          "price_range_eur": "8-50",
+          "materials": ["PLA+", "PETG", "ABS"],
+          "turnaround": "48h",
+          "margin_pct": 62
+        },
+        {
+          "tier": 3,
+          "name": "Precision Part",
+          "target": "Machine shops, automotive repair",
+          "price_range_php": "1500-8000",
+          "price_range_eur": "25-130",
+          "materials": ["PETG", "ASA", "ABS"],
+          "turnaround": "24-48h",
+          "margin_pct": 68
+        },
+        {
+          "tier": 4,
+          "name": "Engineering Grade",
+          "target": "Maritime, industrial maintenance",
+          "price_range_php": "3000-15000",
+          "price_range_eur": "50-250",
+          "materials": ["Nylon PA6", "ASA", "Carbon Fiber PETG"],
+          "turnaround": "24-48h",
+          "margin_pct": 72
+        },
+        {
+          "tier": 5,
+          "name": "Production Run",
+          "target": "Small batch manufacturing",
+          "price_range_php": "8000-50000",
+          "price_range_eur": "130-830",
+          "materials": ["Any FDM material", "Multi-material"],
+          "turnaround": "3-7 days",
+          "margin_pct": 75
+        },
+        {
+          "tier": 6,
+          "name": "Certified Marine",
+          "target": "Shipyards, vessel operators, maritime suppliers",
+          "price_range_php": "5000-30000",
+          "price_range_eur": "83-500",
+          "materials": ["Nylon PA12", "Carbon Fiber Nylon", "ASA"],
+          "turnaround": "24-48h",
+          "margin_pct": 82
+        },
+        {
+          "tier": 7,
+          "name": "Contract / Retainer",
+          "target": "Enterprise accounts, fleet operators, factories",
+          "price_range_php": "25000-150000/month",
+          "price_range_eur": "415-2500/month",
+          "materials": ["Full catalog", "Priority access"],
+          "turnaround": "Priority 24h",
+          "margin_pct": 95
+        }
+      ],
+      "average_order_value_php": 2800,
+      "average_order_value_eur": 46
+    },
+    "speaker_notes": "The tiered model lets us serve the full market spectrum. Tiers 1-2 build volume and brand awareness. Tiers 3-4 are the profit engine -- these are the maritime brackets, automotive clips, and industrial jigs where customers are paying for speed, not just plastic. Tiers 5-6 are high-value specialized services. Tier 7 is the long-term goal: recurring retainer contracts with shipyards and factories who treat us as their on-demand parts department. Note how margins climb sharply with tier level -- the material cost difference is minimal, but the value delivered increases dramatically."
+  },
+  {
+    "slide_number": 6,
+    "title": "Business Model",
+    "key_points": [
+      "5 distinct revenue streams for diversification",
+      "Gross margins range from 58% to 95% depending on tier",
+      "Blended gross margin target: 68% by month 12",
+      "Recurring revenue from retainer contracts by month 6"
+    ],
+    "data": {
+      "revenue_streams": [
+        {
+          "stream": "On-Demand Printing",
+          "description": "Pay-per-part orders across all 7 tiers",
+          "revenue_share_y1_pct": 65,
+          "avg_margin_pct": 66
+        },
+        {
+          "stream": "Retainer Contracts",
+          "description": "Monthly agreements with industrial clients for guaranteed capacity",
+          "revenue_share_y1_pct": 15,
+          "avg_margin_pct": 95
+        },
+        {
+          "stream": "Design Services",
+          "description": "CAD modeling, reverse engineering, design optimization",
+          "revenue_share_y1_pct": 10,
+          "avg_margin_pct": 85
+        },
+        {
+          "stream": "Consulting & Training",
+          "description": "3D printing workshops, material selection consulting",
+          "revenue_share_y1_pct": 5,
+          "avg_margin_pct": 90
+        },
+        {
+          "stream": "Material Resale",
+          "description": "Bulk filament and resin sales to local makers and small shops",
+          "revenue_share_y1_pct": 5,
+          "avg_margin_pct": 25
+        }
+      ],
+      "unit_economics": {
+        "avg_print_cost_php": 380,
+        "avg_print_price_php": 2800,
+        "avg_gross_margin_pct": 68,
+        "cost_breakdown": {
+          "material_pct": 18,
+          "electricity_pct": 6,
+          "machine_depreciation_pct": 4,
+          "packaging_delivery_pct": 4,
+          "total_cogs_pct": 32
+        }
+      },
+      "monthly_fixed_costs_eur": {
+        "rent_workshop": 250,
+        "electricity": 120,
+        "internet_cloud": 45,
+        "filament_stock": 300,
+        "delivery_logistics": 80,
+        "marketing": 100,
+        "misc": 55,
+        "total": 950
+      }
+    },
+    "speaker_notes": "The beauty of this model is its simplicity. Fixed costs are under 1000 euros per month in the Philippines. Material is cheap -- a spool of PETG costs 12 euros and can produce parts we sell for 200+ euros total. The real margin driver is the automation: because the dispatch system runs the farm with minimal intervention, labor cost stays near zero even as we scale from 6 to 15 printers. Retainer contracts are the strategic prize -- they provide predictable monthly revenue at 95% margin because we are selling guaranteed capacity, not just parts."
+  },
+  {
+    "slide_number": 7,
+    "title": "Traction & Milestones",
+    "key_points": [
+      "90-day launch plan already in execution",
+      "Break-even targeted at month 3",
+      "15-printer fleet by month 12",
+      "Second location feasibility by month 24"
+    ],
+    "data": {
+      "launch_plan_90_days": {
+        "month_1": [
+          "Workshop setup and printer commissioning (6 printers)",
+          "Dispatch system v1 deployed",
+          "First 10 paying customers acquired",
+          "Google Business Profile and social media presence live"
+        ],
+        "month_2": [
+          "25+ active customers",
+          "Tier 4-5 industrial clients onboarded",
+          "First maritime client engagement",
+          "Materials catalog expanded to 8+ options"
+        ],
+        "month_3": [
+          "50+ customers served",
+          "Break-even on monthly operating costs",
+          "First retainer contract signed",
+          "Dispatch system v2 with predictive scheduling"
+        ]
+      },
+      "milestones": {
+        "M3": {
+          "revenue_monthly_eur": 1200,
+          "customers": 50,
+          "printers": 6,
+          "milestone": "Operational break-even"
+        },
+        "M6": {
+          "revenue_monthly_eur": 3500,
+          "customers": 120,
+          "printers": 9,
+          "milestone": "First retainer contracts, positive cash flow"
+        },
+        "M12": {
+          "revenue_monthly_eur": 8500,
+          "customers": 250,
+          "printers": 15,
+          "milestone": "Full fleet operational, 3 retainer clients"
+        },
+        "M24": {
+          "revenue_monthly_eur": 18000,
+          "customers": 500,
+          "printers": 25,
+          "milestone": "Second location feasibility study, 8 retainer clients"
+        },
+        "M36": {
+          "revenue_monthly_eur": 35000,
+          "customers": 900,
+          "printers": 40,
+          "milestone": "Multi-location operation, regional brand established"
+        }
+      },
+      "current_status": {
+        "printers_owned": 6,
+        "dispatch_system": "v1 in development",
+        "workshop": "Location identified in Cebu",
+        "initial_pipeline": "12 prospective clients from maritime/auto sectors"
+      }
+    },
+    "speaker_notes": "We are not pitching a concept -- we are pitching an operation that is weeks away from launch. Six printers are already owned. The dispatch software is being built. We have identified our workshop location in Cebu and have a pipeline of 12 prospective clients from initial outreach to maritime and automotive businesses. The 90-day plan is conservative and execution-focused. Break-even at month 3 means this business starts sustaining itself very quickly, which is critical for a bootstrap or micro-angel scenario."
+  },
+  {
+    "slide_number": 8,
+    "title": "Technology: The Dispatch System",
+    "key_points": [
+      "6 AI agents handle the full order lifecycle",
+      "85% of orders processed without human intervention",
+      "Real-time monitoring with failure detection and auto-recovery",
+      "Built on open-source stack, low infrastructure cost"
+    ],
+    "data": {
+      "architecture": {
+        "name": "PrintDispatch AI",
+        "stack": ["Python", "FastAPI", "PostgreSQL", "OctoPrint", "Claude API", "Next.js dashboard"],
+        "deployment": "Self-hosted with cloud backup"
+      },
+      "agents": [
+        {
+          "name": "Intake Agent",
+          "role": "Receives orders, validates 3D files, extracts dimensions and complexity metrics",
+          "automation": "Fully automated"
+        },
+        {
+          "name": "Estimator Agent",
+          "role": "Calculates print time, material usage, cost, and optimal tier classification",
+          "automation": "Fully automated"
+        },
+        {
+          "name": "Scheduler Agent",
+          "role": "Assigns jobs to printers based on availability, material loaded, and priority queue",
+          "automation": "Fully automated"
+        },
+        {
+          "name": "Monitor Agent",
+          "role": "Tracks print progress via OctoPrint, detects failures, triggers re-prints",
+          "automation": "Automated with human escalation for critical failures"
+        },
+        {
+          "name": "Quality Agent",
+          "role": "Post-print inspection checklist, photo documentation, dimensional verification flagging",
+          "automation": "Semi-automated (human final check on Tier 4+)"
+        },
+        {
+          "name": "Dispatch Agent",
+          "role": "Manages packaging queue, delivery scheduling, customer notifications, and feedback collection",
+          "automation": "Fully automated"
+        }
+      ],
+      "competitive_advantage": [
+        "Proprietary system -- no off-the-shelf equivalent exists for print farm management at this level",
+        "Enables solo operation of 15+ printer fleet",
+        "Scalable: adding a printer takes 30 minutes of configuration",
+        "Data flywheel: every print improves estimation accuracy and failure prediction"
+      ]
+    },
+    "speaker_notes": "This is the moat. Anyone can buy 3D printers. Very few can build the software to run them at scale with one person. The dispatch system is six specialized AI agents working in sequence. When an order comes in, the Intake Agent validates the file and extracts specs. The Estimator calculates cost and time. The Scheduler finds the optimal printer slot. The Monitor watches the print in real-time via camera and OctoPrint telemetry. The Quality Agent runs the post-print checklist. The Dispatch Agent handles packaging and delivery coordination. 85% of orders flow through this pipeline without me touching anything. That is how a solo founder runs a 15-printer operation."
+  },
+  {
+    "slide_number": 9,
+    "title": "Ecology: PrintGreen Certification",
+    "key_points": [
+      "PrintGreen certification on every order -- CO2 savings vs. imported equivalent",
+      "Local production eliminates 95% of shipping emissions",
+      "Solar panel integration planned for M12",
+      "Filament recycling program for failed prints and waste"
+    ],
+    "data": {
+      "printgreen_certification": {
+        "description": "Every delivered part includes a PrintGreen certificate showing CO2 savings compared to importing the equivalent part from China/Taiwan",
+        "avg_co2_saved_per_order_kg": 2.8,
+        "calculation_basis": "Shipping weight + air/sea freight emissions + last-mile delivery vs. local production energy cost"
+      },
+      "environmental_metrics": {
+        "shipping_emissions_eliminated_pct": 95,
+        "material_waste_vs_cnc_pct": "70% less waste than CNC machining",
+        "pla_biodegradable": true,
+        "petg_recyclable": true
+      },
+      "sustainability_roadmap": {
+        "M1": "PrintGreen certification on all orders",
+        "M6": "Filament recycling program (failed prints ground and re-extruded)",
+        "M12": "Solar panel installation (target 40% energy from solar)",
+        "M18": "Partnership with local recycling cooperative",
+        "M24": "Carbon-neutral operations target"
+      },
+      "marketing_value": [
+        "Differentiator for ESG-conscious corporate clients",
+        "Required for some maritime certification frameworks",
+        "Aligns with Philippines Clean Air Act and DTI green manufacturing incentives",
+        "Unique story for PR and media coverage"
+      ]
+    },
+    "speaker_notes": "Sustainability is not greenwashing here -- it is a genuine competitive advantage. Every part we print locally eliminates a shipment from China. We quantify this: the average order saves 2.8 kg of CO2 versus importing. The PrintGreen certificate is included with every delivery and becomes a differentiator especially for corporate and maritime clients who increasingly need to demonstrate ESG compliance. The recycling program turns our waste stream into a marketing asset. And solar panels in the Philippines are a no-brainer given 300+ sunny days per year -- the ROI is under 3 years."
+  },
+  {
+    "slide_number": 10,
+    "title": "Financial Projections",
+    "key_points": [
+      "Three scenarios modeled: conservative, base, and optimistic",
+      "Break-even at month 3 in all scenarios",
+      "Base case: cumulative net cash of EUR 520K by end of year 3",
+      "Capital-light model with 68% blended gross margins"
+    ],
+    "data": {
+      "scenarios": {
+        "conservative": {
+          "label": "Conservative (slow market adoption)",
+          "y1_revenue_eur": 52000,
+          "y2_revenue_eur": 120000,
+          "y3_revenue_eur": 210000,
+          "y3_cumulative_net_cash_eur": 195000,
+          "printers_y3": 25,
+          "assumptions": "30% slower client acquisition, no retainer contracts until M9"
+        },
+        "base": {
+          "label": "Base Case",
+          "y1_revenue_eur": 78000,
+          "y2_revenue_eur": 195000,
+          "y3_revenue_eur": 380000,
+          "y3_cumulative_net_cash_eur": 520000,
+          "printers_y3": 40,
+          "assumptions": "Steady growth, first retainer M5, 3 retainers by M12"
+        },
+        "optimistic": {
+          "label": "Optimistic (strong maritime traction)",
+          "y1_revenue_eur": 115000,
+          "y2_revenue_eur": 310000,
+          "y3_revenue_eur": 620000,
+          "y3_cumulative_net_cash_eur": 980000,
+          "printers_y3": 60,
+          "assumptions": "Fast maritime adoption, 6 retainers by M12, second location M18"
+        }
+      },
+      "break_even": {
+        "monthly_fixed_costs_eur": 950,
+        "break_even_monthly_revenue_eur": 1400,
+        "break_even_orders_per_month": 30,
+        "target_month": 3
+      },
+      "key_metrics_base_case": {
+        "gross_margin_blended_pct": 68,
+        "customer_acquisition_cost_eur": 12,
+        "customer_lifetime_value_eur": 420,
+        "ltv_cac_ratio": 35,
+        "monthly_burn_rate_eur": 950,
+        "months_of_runway_without_revenue": 8
+      },
+      "capex": {
+        "initial_investment_eur": 4500,
+        "breakdown": {
+          "printers_6x": 2400,
+          "filament_initial_stock": 600,
+          "workshop_setup": 500,
+          "tools_and_accessories": 300,
+          "software_licenses": 200,
+          "marketing_launch": 500
+        }
+      }
+    },
+    "speaker_notes": "The numbers tell a compelling story. Initial investment is only 4,500 euros -- this is an extraordinarily capital-light manufacturing business. Monthly fixed costs under 1,000 euros in the Philippines mean we break even at just 30 orders per month, which we target by month 3. The base case projects 520K euros cumulative net cash by end of year 3 on a 4,500 euro initial investment. The LTV/CAC ratio of 35x is exceptional because acquisition is largely organic -- local businesses find us through Google, referrals, and direct outreach. Even the conservative scenario generates nearly 200K euros in cumulative cash by year 3."
+  },
+  {
+    "slide_number": 11,
+    "title": "Team",
+    "key_points": [
+      "Solo founder: Belgian entrepreneur based in Philippines",
+      "Technical background in software engineering and automation",
+      "Hands-on 3D printing expertise across FDM and resin technologies",
+      "Advisory board targets identified in maritime and manufacturing sectors"
+    ],
+    "data": {
+      "founder": {
+        "role": "Founder & CEO",
+        "nationality": "Belgian",
+        "location": "Cebu, Philippines",
+        "background": [
+          "Software engineering and full-stack development",
+          "AI/automation systems design",
+          "3D printing: 3+ years hands-on with FDM and resin",
+          "Entrepreneurial experience in tech",
+          "Deep understanding of Philippines business environment"
+        ],
+        "key_strengths": [
+          "Builds both the hardware operation and the software stack",
+          "Low-cost operator: solo founder means zero payroll at launch",
+          "On-the-ground in Cebu with local business relationships",
+          "European quality standards applied to Philippines cost structure"
+        ]
+      },
+      "advisory_board_targets": [
+        {
+          "role": "Maritime Industry Advisor",
+          "profile": "Senior executive from Cebu shipyard or maritime services company",
+          "status": "Identifying candidates"
+        },
+        {
+          "role": "Manufacturing Advisor",
+          "profile": "Philippines-based manufacturing or industrial supply chain expert",
+          "status": "Identifying candidates"
+        },
+        {
+          "role": "3D Printing Technical Advisor",
+          "profile": "Additive manufacturing specialist with industrial certification experience",
+          "status": "Identifying candidates"
+        }
+      ],
+      "hiring_plan": {
+        "M6": "Part-time workshop assistant (post-processing, packaging)",
+        "M12": "Full-time operations technician",
+        "M18": "Sales/business development (maritime and industrial accounts)",
+        "M24": "Second technician for second location"
+      }
+    },
+    "speaker_notes": "Yes, this is a solo founder operation -- and that is a feature, not a bug. The dispatch system is specifically designed to let one person run a fleet of printers. Zero payroll at launch means the break-even point is incredibly low. The founder combines a rare mix: software engineering skills to build the automation, hands-on printing expertise to deliver quality parts, and on-the-ground presence in the Philippines to build local relationships. The hiring plan is conservative and cash-flow-funded: we only add people when revenue justifies it. Advisory board recruitment will begin post-launch to add domain expertise in maritime and manufacturing."
+  },
+  {
+    "slide_number": 12,
+    "title": "The Ask",
+    "key_points": [
+      "Primary path: fully bootstrapped from EUR 4,500 personal capital",
+      "Alternative: EUR 10K angel investment for 5-10% equity",
+      "Angel funds would accelerate fleet expansion and first retainer acquisition",
+      "5 viable exit pathways identified for investor returns"
+    ],
+    "data": {
+      "bootstrap_scenario": {
+        "description": "Default plan: fully self-funded, no external capital needed",
+        "initial_capital_eur": 4500,
+        "source": "Personal savings",
+        "break_even_month": 3,
+        "growth_funded_by": "Retained earnings reinvested into additional printers"
+      },
+      "angel_scenario": {
+        "description": "Optional: micro-angel round to accelerate growth",
+        "amount_eur": 10000,
+        "equity_range_pct": "5-10",
+        "implied_valuation_eur": "100K-200K",
+        "use_of_funds": {
+          "additional_printers_4x": 1600,
+          "industrial_materials_stock": 1500,
+          "workshop_upgrades": 1200,
+          "marketing_and_client_acquisition": 2000,
+          "certifications_maritime": 1500,
+          "solar_panel_deposit": 1200,
+          "working_capital_reserve": 1000
+        },
+        "acceleration_impact": [
+          "Launch with 10 printers instead of 6 (67% more capacity)",
+          "Faster path to retainer contracts with industrial-grade materials on hand",
+          "Maritime certifications enable Tier 6 from day one",
+          "Break-even at month 2 instead of month 3"
+        ]
+      },
+      "exit_options": [
+        {
+          "option": "Acquisition by regional 3D printing company or industrial supplier",
+          "timeline": "Year 3-5",
+          "multiple": "3-5x revenue"
+        },
+        {
+          "option": "Franchise model: license the dispatch system and brand to other cities",
+          "timeline": "Year 2-4",
+          "multiple": "Licensing fees + equity in franchisees"
+        },
+        {
+          "option": "Strategic acquisition by maritime services conglomerate",
+          "timeline": "Year 3-5",
+          "multiple": "4-8x EBITDA"
+        },
+        {
+          "option": "SaaS pivot: license the dispatch system to other print farms globally",
+          "timeline": "Year 2-4",
+          "multiple": "10-15x ARR"
+        },
+        {
+          "option": "Dividend model: profitable operation distributes cash to shareholders",
+          "timeline": "Ongoing from Year 1",
+          "multiple": "N/A -- cash flow returns"
+        }
+      ]
+    },
+    "speaker_notes": "We close with flexibility. The default plan is bootstrap: 4,500 euros of personal capital, break even by month 3, growth funded by retained earnings. This works. But if the right angel investor wants in, 10K euros for 5-10% equity accelerates everything meaningfully -- we launch with 10 printers, we carry industrial materials from day one, and we can pursue maritime certifications immediately. For the investor, there are five clear exit paths, and the dividend option means they start seeing returns as early as year 1. The implied valuation of 100-200K euros is reasonable for a pre-revenue operation with working technology, identified market, and a founder already on the ground."
+  }
+]

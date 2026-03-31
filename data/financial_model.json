@@ -1,0 +1,454 @@
+{
+  "metadata": {
+    "business_name": "PrintDispatch Philippines",
+    "legal_entity": "PrintDispatch OPC",
+    "version": "1.0.0",
+    "currency": "EUR",
+    "fx_rate_php_per_eur": 62,
+    "model_date": "2026-03-31",
+    "projection_horizon_months": 36,
+    "notes": "All EUR amounts converted at 1 EUR = 62 PHP. Philippine-based 3D printing service bureau targeting B2C (Shopee/Lazada/Facebook) and B2B (marine, industrial, architectural) segments."
+  },
+
+  "initial_investment": {
+    "hardware": {
+      "items": [
+        { "name": "Bambu Lab A1 Mini + AMS (x6)", "unit_price_eur": 350, "quantity": 6, "total_eur": 2100 },
+        { "name": "Bambu Lab P1S (x2)", "unit_price_eur": 800, "quantity": 2, "total_eur": 1600 },
+        { "name": "3D Scanner (Creality Raptor)", "unit_price_eur": 700, "quantity": 1, "total_eur": 700 },
+        { "name": "UPS / AVR units", "unit_price_eur": 150, "quantity": 2, "total_eur": 300 },
+        { "name": "Shelving / printer racks", "unit_price_eur": 200, "quantity": 1, "total_eur": 200 },
+        { "name": "Networking (router, switch, cables)", "unit_price_eur": 80, "quantity": 1, "total_eur": 80 },
+        { "name": "Misc tools (calipers, scrapers, deburring)", "unit_price_eur": 60, "quantity": 1, "total_eur": 60 }
+      ],
+      "subtotal_eur": 5040
+    },
+    "software": {
+      "items": [
+        { "name": "Make.com (Core plan)", "type": "monthly", "cost_eur_per_month": 20, "prepaid_months": 1, "total_eur": 20 },
+        { "name": "Domain names (printdispatch.ph + .com)", "type": "annual", "cost_eur_per_year": 30, "total_eur": 30 },
+        { "name": "Obico (self-hosted)", "type": "one_time", "total_eur": 0 },
+        { "name": "Bambu Handy / Cloud (free tier)", "type": "monthly", "cost_eur_per_month": 0, "total_eur": 0 },
+        { "name": "Notion workspace", "type": "monthly", "cost_eur_per_month": 0, "total_eur": 0 }
+      ],
+      "subtotal_eur": 50
+    },
+    "legal": {
+      "items": [
+        { "name": "OPC registration (SEC)", "total_eur": 100 },
+        { "name": "BIR registration + tax stamps", "total_eur": 80 },
+        { "name": "Barangay clearance + business permit", "total_eur": 65 },
+        { "name": "Mayor's permit + fire safety", "total_eur": 95 },
+        { "name": "DTI business name registration", "total_eur": 15 },
+        { "name": "Notarial fees", "total_eur": 45 }
+      ],
+      "subtotal_eur": 400
+    },
+    "marketing": {
+      "items": [
+        { "name": "Facebook/Meta Ads initial budget", "total_eur": 300 },
+        { "name": "Business cards + flyers (500 pcs)", "total_eur": 40 },
+        { "name": "Logo / branding package (Fiverr)", "total_eur": 80 },
+        { "name": "Sample prints for showroom", "total_eur": 50 },
+        { "name": "Shopee/Lazada store setup + listing photos", "total_eur": 30 }
+      ],
+      "subtotal_eur": 500
+    },
+    "working_capital": {
+      "items": [
+        { "name": "Filament stock (3-month supply, mixed)", "total_eur": 550 },
+        { "name": "Office supplies + packaging materials", "total_eur": 100 },
+        { "name": "Electricity deposit", "total_eur": 80 },
+        { "name": "Petty cash float", "total_eur": 70 }
+      ],
+      "subtotal_eur": 800
+    },
+    "total_conservative_eur": 5500,
+    "total_realistic_eur": 6200,
+    "contingency_note": "Realistic includes 10-12% contingency on hardware shipping/customs and unexpected permit fees."
+  },
+
+  "unit_economics": {
+    "materials": {
+      "cost_per_kg_eur": {
+        "PLA_plus": 14.5,
+        "PETG": 17.0,
+        "ASA": 22.0,
+        "TPU_95A": 28.0,
+        "Nylon_PA12": 45.0,
+        "PETG_CF": 38.0
+      },
+      "avg_material_per_order_g": {
+        "b2c_avg": 85,
+        "b2b_avg": 320
+      }
+    },
+    "electricity": {
+      "cost_per_kwh_php": 9.5,
+      "cost_per_kwh_eur": 0.153,
+      "avg_kwh_per_print_hour": 0.18,
+      "avg_print_hours_per_b2c_order": 3.5,
+      "avg_print_hours_per_b2b_order": 12
+    },
+    "labour": {
+      "operator_hourly_php": 137,
+      "operator_hourly_eur": 2.21,
+      "monthly_salary_full_time_eur": 370,
+      "avg_labour_hours_per_b2c_order": 0.5,
+      "avg_labour_hours_per_b2b_order": 2.0
+    },
+    "margin_by_tier": {
+      "tier_1_basic_fdm": { "description": "PLA/PETG standard prints", "avg_order_value_eur": 8.50, "cogs_eur": 3.20, "gross_margin_pct": 62.4 },
+      "tier_2_engineering": { "description": "ASA/Nylon functional parts", "avg_order_value_eur": 18.00, "cogs_eur": 7.80, "gross_margin_pct": 56.7 },
+      "tier_3_flexible": { "description": "TPU gaskets, seals, grips", "avg_order_value_eur": 14.00, "cogs_eur": 5.60, "gross_margin_pct": 60.0 },
+      "tier_4_composite": { "description": "PETG-CF structural parts", "avg_order_value_eur": 28.00, "cogs_eur": 13.40, "gross_margin_pct": 52.1 },
+      "tier_5_scan_to_print": { "description": "3D scanning + reproduction", "avg_order_value_eur": 35.00, "cogs_eur": 12.00, "gross_margin_pct": 65.7 },
+      "tier_6_batch_b2b": { "description": "B2B batch production runs", "avg_order_value_eur": 120.00, "cogs_eur": 52.00, "gross_margin_pct": 56.7 },
+      "tier_7_naval_industrial": { "description": "Marine/industrial certified parts", "avg_order_value_eur": 220.00, "cogs_eur": 88.00, "gross_margin_pct": 60.0 }
+    },
+    "delivery": {
+      "local_delivery_cost_eur": 1.60,
+      "nationwide_shipping_avg_eur": 3.20,
+      "delivery_charged_to_customer": true
+    }
+  },
+
+  "monthly_projections": [
+    {
+      "month": 1,
+      "bear": { "machines_active": 4, "orders_b2c": 15, "orders_b2b": 0, "revenue": 128, "cogs": 52, "opex": 320, "net_profit": -244, "cumulative_cash": -244 },
+      "base": { "machines_active": 6, "orders_b2c": 25, "orders_b2b": 1, "revenue": 333, "cogs": 130, "opex": 340, "net_profit": -137, "cumulative_cash": -137 },
+      "bull": { "machines_active": 8, "orders_b2c": 40, "orders_b2b": 2, "revenue": 580, "cogs": 220, "opex": 360, "net_profit": 0, "cumulative_cash": 0 }
+    },
+    {
+      "month": 2,
+      "bear": { "machines_active": 4, "orders_b2c": 22, "orders_b2b": 0, "revenue": 187, "cogs": 75, "opex": 320, "net_profit": -208, "cumulative_cash": -452 },
+      "base": { "machines_active": 6, "orders_b2c": 35, "orders_b2b": 1, "revenue": 418, "cogs": 163, "opex": 340, "net_profit": -85, "cumulative_cash": -222 },
+      "bull": { "machines_active": 8, "orders_b2c": 55, "orders_b2b": 3, "revenue": 828, "cogs": 314, "opex": 370, "net_profit": 144, "cumulative_cash": 144 }
+    },
+    {
+      "month": 3,
+      "bear": { "machines_active": 5, "orders_b2c": 28, "orders_b2b": 0, "revenue": 238, "cogs": 95, "opex": 325, "net_profit": -182, "cumulative_cash": -634 },
+      "base": { "machines_active": 7, "orders_b2c": 45, "orders_b2b": 2, "revenue": 623, "cogs": 243, "opex": 350, "net_profit": 30, "cumulative_cash": -192 },
+      "bull": { "machines_active": 8, "orders_b2c": 65, "orders_b2b": 4, "revenue": 1033, "cogs": 392, "opex": 380, "net_profit": 261, "cumulative_cash": 405 }
+    },
+    {
+      "month": 4,
+      "bear": { "machines_active": 5, "orders_b2c": 32, "orders_b2b": 1, "revenue": 392, "cogs": 157, "opex": 330, "net_profit": -95, "cumulative_cash": -729 },
+      "base": { "machines_active": 7, "orders_b2c": 52, "orders_b2b": 3, "revenue": 802, "cogs": 313, "opex": 355, "net_profit": 134, "cumulative_cash": -58 },
+      "bull": { "machines_active": 8, "orders_b2c": 72, "orders_b2b": 5, "revenue": 1212, "cogs": 460, "opex": 400, "net_profit": 352, "cumulative_cash": 757 }
+    },
+    {
+      "month": 5,
+      "bear": { "machines_active": 5, "orders_b2c": 35, "orders_b2b": 1, "revenue": 418, "cogs": 167, "opex": 330, "net_profit": -79, "cumulative_cash": -808 },
+      "base": { "machines_active": 8, "orders_b2c": 58, "orders_b2b": 3, "revenue": 853, "cogs": 333, "opex": 370, "net_profit": 150, "cumulative_cash": 92 },
+      "bull": { "machines_active": 8, "orders_b2c": 80, "orders_b2b": 6, "revenue": 1400, "cogs": 532, "opex": 420, "net_profit": 448, "cumulative_cash": 1205 }
+    },
+    {
+      "month": 6,
+      "bear": { "machines_active": 6, "orders_b2c": 38, "orders_b2b": 1, "revenue": 443, "cogs": 177, "opex": 335, "net_profit": -69, "cumulative_cash": -877 },
+      "base": { "machines_active": 8, "orders_b2c": 62, "orders_b2b": 4, "revenue": 1007, "cogs": 393, "opex": 375, "net_profit": 239, "cumulative_cash": 331 },
+      "bull": { "machines_active": 8, "orders_b2c": 85, "orders_b2b": 7, "revenue": 1563, "cogs": 594, "opex": 440, "net_profit": 529, "cumulative_cash": 1734 }
+    },
+    {
+      "month": 7,
+      "bear": { "machines_active": 6, "orders_b2c": 40, "orders_b2b": 1, "revenue": 460, "cogs": 184, "opex": 335, "net_profit": -59, "cumulative_cash": -936 },
+      "base": { "machines_active": 8, "orders_b2c": 65, "orders_b2b": 4, "revenue": 1033, "cogs": 403, "opex": 380, "net_profit": 250, "cumulative_cash": 581 },
+      "bull": { "machines_active": 8, "orders_b2c": 90, "orders_b2b": 8, "revenue": 1765, "cogs": 670, "opex": 460, "net_profit": 635, "cumulative_cash": 2369 }
+    },
+    {
+      "month": 8,
+      "bear": { "machines_active": 6, "orders_b2c": 42, "orders_b2b": 1, "revenue": 477, "cogs": 191, "opex": 340, "net_profit": -54, "cumulative_cash": -990 },
+      "base": { "machines_active": 8, "orders_b2c": 68, "orders_b2b": 5, "revenue": 1178, "cogs": 459, "opex": 385, "net_profit": 334, "cumulative_cash": 915 },
+      "bull": { "machines_active": 8, "orders_b2c": 92, "orders_b2b": 9, "revenue": 1982, "cogs": 753, "opex": 480, "net_profit": 749, "cumulative_cash": 3118 }
+    },
+    {
+      "month": 9,
+      "bear": { "machines_active": 6, "orders_b2c": 44, "orders_b2b": 1, "revenue": 494, "cogs": 198, "opex": 340, "net_profit": -44, "cumulative_cash": -1034 },
+      "base": { "machines_active": 8, "orders_b2c": 70, "orders_b2b": 5, "revenue": 1195, "cogs": 466, "opex": 385, "net_profit": 344, "cumulative_cash": 1259 },
+      "bull": { "machines_active": 8, "orders_b2c": 95, "orders_b2b": 10, "revenue": 2208, "cogs": 839, "opex": 500, "net_profit": 869, "cumulative_cash": 3987 }
+    },
+    {
+      "month": 10,
+      "bear": { "machines_active": 6, "orders_b2c": 46, "orders_b2b": 2, "revenue": 631, "cogs": 252, "opex": 345, "net_profit": 34, "cumulative_cash": -1000 },
+      "base": { "machines_active": 8, "orders_b2c": 72, "orders_b2b": 5, "revenue": 1212, "cogs": 473, "opex": 390, "net_profit": 349, "cumulative_cash": 1608 },
+      "bull": { "machines_active": 8, "orders_b2c": 98, "orders_b2b": 11, "revenue": 2433, "cogs": 925, "opex": 520, "net_profit": 988, "cumulative_cash": 4975 }
+    },
+    {
+      "month": 11,
+      "bear": { "machines_active": 6, "orders_b2c": 48, "orders_b2b": 2, "revenue": 648, "cogs": 259, "opex": 345, "net_profit": 44, "cumulative_cash": -956 },
+      "base": { "machines_active": 8, "orders_b2c": 74, "orders_b2b": 6, "revenue": 1349, "cogs": 526, "opex": 395, "net_profit": 428, "cumulative_cash": 2036 },
+      "bull": { "machines_active": 8, "orders_b2c": 100, "orders_b2b": 12, "revenue": 2650, "cogs": 1007, "opex": 540, "net_profit": 1103, "cumulative_cash": 6078 }
+    },
+    {
+      "month": 12,
+      "bear": { "machines_active": 6, "orders_b2c": 50, "orders_b2b": 2, "revenue": 665, "cogs": 266, "opex": 350, "net_profit": 49, "cumulative_cash": -907 },
+      "base": { "machines_active": 8, "orders_b2c": 76, "orders_b2b": 6, "revenue": 1366, "cogs": 533, "opex": 395, "net_profit": 438, "cumulative_cash": 2474 },
+      "bull": { "machines_active": 8, "orders_b2c": 105, "orders_b2b": 13, "revenue": 2893, "cogs": 1099, "opex": 560, "net_profit": 1234, "cumulative_cash": 7312 }
+    },
+    {
+      "month": 13,
+      "bear": { "machines_active": 7, "orders_b2c": 52, "orders_b2b": 2, "revenue": 692, "cogs": 277, "opex": 355, "net_profit": 60, "cumulative_cash": -847 },
+      "base": { "machines_active": 8, "orders_b2c": 80, "orders_b2b": 7, "revenue": 1520, "cogs": 593, "opex": 410, "net_profit": 517, "cumulative_cash": 2991 },
+      "bull": { "machines_active": 10, "orders_b2c": 110, "orders_b2b": 14, "revenue": 3115, "cogs": 1184, "opex": 600, "net_profit": 1331, "cumulative_cash": 8643 }
+    },
+    {
+      "month": 14,
+      "bear": { "machines_active": 7, "orders_b2c": 54, "orders_b2b": 2, "revenue": 709, "cogs": 284, "opex": 355, "net_profit": 70, "cumulative_cash": -777 },
+      "base": { "machines_active": 8, "orders_b2c": 82, "orders_b2b": 7, "revenue": 1537, "cogs": 600, "opex": 410, "net_profit": 527, "cumulative_cash": 3518 },
+      "bull": { "machines_active": 10, "orders_b2c": 115, "orders_b2b": 15, "revenue": 3328, "cogs": 1265, "opex": 620, "net_profit": 1443, "cumulative_cash": 10086 }
+    },
+    {
+      "month": 15,
+      "bear": { "machines_active": 7, "orders_b2c": 55, "orders_b2b": 2, "revenue": 718, "cogs": 287, "opex": 360, "net_profit": 71, "cumulative_cash": -706 },
+      "base": { "machines_active": 8, "orders_b2c": 84, "orders_b2b": 7, "revenue": 1554, "cogs": 606, "opex": 415, "net_profit": 533, "cumulative_cash": 4051 },
+      "bull": { "machines_active": 10, "orders_b2c": 118, "orders_b2b": 16, "revenue": 3524, "cogs": 1339, "opex": 640, "net_profit": 1545, "cumulative_cash": 11631 }
+    },
+    {
+      "month": 16,
+      "bear": { "machines_active": 7, "orders_b2c": 56, "orders_b2b": 3, "revenue": 836, "cogs": 334, "opex": 365, "net_profit": 137, "cumulative_cash": -569 },
+      "base": { "machines_active": 8, "orders_b2c": 85, "orders_b2b": 8, "revenue": 1683, "cogs": 656, "opex": 420, "net_profit": 607, "cumulative_cash": 4658 },
+      "bull": { "machines_active": 12, "orders_b2c": 120, "orders_b2b": 17, "revenue": 3740, "cogs": 1421, "opex": 680, "net_profit": 1639, "cumulative_cash": 13270 }
+    },
+    {
+      "month": 17,
+      "bear": { "machines_active": 7, "orders_b2c": 58, "orders_b2b": 3, "revenue": 853, "cogs": 341, "opex": 365, "net_profit": 147, "cumulative_cash": -422 },
+      "base": { "machines_active": 8, "orders_b2c": 86, "orders_b2b": 8, "revenue": 1692, "cogs": 660, "opex": 420, "net_profit": 612, "cumulative_cash": 5270 },
+      "bull": { "machines_active": 12, "orders_b2c": 122, "orders_b2b": 18, "revenue": 3937, "cogs": 1496, "opex": 700, "net_profit": 1741, "cumulative_cash": 15011 }
+    },
+    {
+      "month": 18,
+      "bear": { "machines_active": 7, "orders_b2c": 60, "orders_b2b": 3, "revenue": 870, "cogs": 348, "opex": 370, "net_profit": 152, "cumulative_cash": -270 },
+      "base": { "machines_active": 8, "orders_b2c": 88, "orders_b2b": 8, "revenue": 1708, "cogs": 666, "opex": 425, "net_profit": 617, "cumulative_cash": 5887 },
+      "bull": { "machines_active": 12, "orders_b2c": 125, "orders_b2b": 19, "revenue": 4163, "cogs": 1582, "opex": 720, "net_profit": 1861, "cumulative_cash": 16872 }
+    },
+    {
+      "month": 19,
+      "bear": { "machines_active": 7, "orders_b2c": 60, "orders_b2b": 3, "revenue": 870, "cogs": 348, "opex": 370, "net_profit": 152, "cumulative_cash": -118 },
+      "base": { "machines_active": 10, "orders_b2c": 90, "orders_b2b": 9, "revenue": 1845, "cogs": 720, "opex": 440, "net_profit": 685, "cumulative_cash": 6572 },
+      "bull": { "machines_active": 12, "orders_b2c": 128, "orders_b2b": 20, "revenue": 4389, "cogs": 1668, "opex": 740, "net_profit": 1981, "cumulative_cash": 18853 }
+    },
+    {
+      "month": 20,
+      "bear": { "machines_active": 7, "orders_b2c": 62, "orders_b2b": 3, "revenue": 887, "cogs": 355, "opex": 375, "net_profit": 157, "cumulative_cash": 39 },
+      "base": { "machines_active": 10, "orders_b2c": 92, "orders_b2b": 9, "revenue": 1862, "cogs": 726, "opex": 440, "net_profit": 696, "cumulative_cash": 7268 },
+      "bull": { "machines_active": 14, "orders_b2c": 130, "orders_b2b": 21, "revenue": 4585, "cogs": 1742, "opex": 780, "net_profit": 2063, "cumulative_cash": 20916 }
+    },
+    {
+      "month": 21,
+      "bear": { "machines_active": 7, "orders_b2c": 63, "orders_b2b": 3, "revenue": 896, "cogs": 358, "opex": 375, "net_profit": 163, "cumulative_cash": 202 },
+      "base": { "machines_active": 10, "orders_b2c": 94, "orders_b2b": 9, "revenue": 1879, "cogs": 733, "opex": 445, "net_profit": 701, "cumulative_cash": 7969 },
+      "bull": { "machines_active": 14, "orders_b2c": 132, "orders_b2b": 22, "revenue": 4763, "cogs": 1810, "opex": 800, "net_profit": 2153, "cumulative_cash": 23069 }
+    },
+    {
+      "month": 22,
+      "bear": { "machines_active": 8, "orders_b2c": 65, "orders_b2b": 3, "revenue": 913, "cogs": 365, "opex": 380, "net_profit": 168, "cumulative_cash": 370 },
+      "base": { "machines_active": 10, "orders_b2c": 95, "orders_b2b": 10, "revenue": 2008, "cogs": 783, "opex": 450, "net_profit": 775, "cumulative_cash": 8744 },
+      "bull": { "machines_active": 14, "orders_b2c": 135, "orders_b2b": 23, "revenue": 4998, "cogs": 1899, "opex": 820, "net_profit": 2279, "cumulative_cash": 25348 }
+    },
+    {
+      "month": 23,
+      "bear": { "machines_active": 8, "orders_b2c": 66, "orders_b2b": 4, "revenue": 1041, "cogs": 416, "opex": 385, "net_profit": 240, "cumulative_cash": 610 },
+      "base": { "machines_active": 10, "orders_b2c": 96, "orders_b2b": 10, "revenue": 2016, "cogs": 786, "opex": 450, "net_profit": 780, "cumulative_cash": 9524 },
+      "bull": { "machines_active": 14, "orders_b2c": 138, "orders_b2b": 24, "revenue": 5233, "cogs": 1989, "opex": 840, "net_profit": 2404, "cumulative_cash": 27752 }
+    },
+    {
+      "month": 24,
+      "bear": { "machines_active": 8, "orders_b2c": 68, "orders_b2b": 4, "revenue": 1058, "cogs": 423, "opex": 385, "net_profit": 250, "cumulative_cash": 860 },
+      "base": { "machines_active": 10, "orders_b2c": 98, "orders_b2b": 10, "revenue": 2033, "cogs": 793, "opex": 455, "net_profit": 785, "cumulative_cash": 10309 },
+      "bull": { "machines_active": 16, "orders_b2c": 140, "orders_b2b": 25, "revenue": 5490, "cogs": 2086, "opex": 880, "net_profit": 2524, "cumulative_cash": 30276 }
+    },
+    {
+      "month": 25,
+      "bear": { "machines_active": 8, "orders_b2c": 70, "orders_b2b": 4, "revenue": 1075, "cogs": 430, "opex": 390, "net_profit": 255, "cumulative_cash": 1115 },
+      "base": { "machines_active": 10, "orders_b2c": 100, "orders_b2b": 11, "revenue": 2170, "cogs": 846, "opex": 460, "net_profit": 864, "cumulative_cash": 11173 },
+      "bull": { "machines_active": 16, "orders_b2c": 142, "orders_b2b": 26, "revenue": 5708, "cogs": 2169, "opex": 900, "net_profit": 2639, "cumulative_cash": 32915 }
+    },
+    {
+      "month": 26,
+      "bear": { "machines_active": 8, "orders_b2c": 70, "orders_b2b": 4, "revenue": 1075, "cogs": 430, "opex": 390, "net_profit": 255, "cumulative_cash": 1370 },
+      "base": { "machines_active": 12, "orders_b2c": 102, "orders_b2b": 11, "revenue": 2187, "cogs": 853, "opex": 470, "net_profit": 864, "cumulative_cash": 12037 },
+      "bull": { "machines_active": 16, "orders_b2c": 145, "orders_b2b": 27, "revenue": 5963, "cogs": 2266, "opex": 920, "net_profit": 2777, "cumulative_cash": 35692 }
+    },
+    {
+      "month": 27,
+      "bear": { "machines_active": 8, "orders_b2c": 72, "orders_b2b": 4, "revenue": 1092, "cogs": 437, "opex": 395, "net_profit": 260, "cumulative_cash": 1630 },
+      "base": { "machines_active": 12, "orders_b2c": 104, "orders_b2b": 12, "revenue": 2324, "cogs": 906, "opex": 475, "net_profit": 943, "cumulative_cash": 12980 },
+      "bull": { "machines_active": 16, "orders_b2c": 148, "orders_b2b": 28, "revenue": 6218, "cogs": 2363, "opex": 940, "net_profit": 2915, "cumulative_cash": 38607 }
+    },
+    {
+      "month": 28,
+      "bear": { "machines_active": 8, "orders_b2c": 73, "orders_b2b": 5, "revenue": 1221, "cogs": 488, "opex": 400, "net_profit": 333, "cumulative_cash": 1963 },
+      "base": { "machines_active": 12, "orders_b2c": 105, "orders_b2b": 12, "revenue": 2333, "cogs": 910, "opex": 475, "net_profit": 948, "cumulative_cash": 13928 },
+      "bull": { "machines_active": 18, "orders_b2c": 150, "orders_b2b": 29, "revenue": 6475, "cogs": 2461, "opex": 980, "net_profit": 3034, "cumulative_cash": 41641 }
+    },
+    {
+      "month": 29,
+      "bear": { "machines_active": 8, "orders_b2c": 74, "orders_b2b": 5, "revenue": 1230, "cogs": 492, "opex": 400, "net_profit": 338, "cumulative_cash": 2301 },
+      "base": { "machines_active": 12, "orders_b2c": 106, "orders_b2b": 12, "revenue": 2342, "cogs": 913, "opex": 480, "net_profit": 949, "cumulative_cash": 14877 },
+      "bull": { "machines_active": 18, "orders_b2c": 152, "orders_b2b": 30, "revenue": 6693, "cogs": 2543, "opex": 1000, "net_profit": 3150, "cumulative_cash": 44791 }
+    },
+    {
+      "month": 30,
+      "bear": { "machines_active": 8, "orders_b2c": 75, "orders_b2b": 5, "revenue": 1238, "cogs": 495, "opex": 405, "net_profit": 338, "cumulative_cash": 2639 },
+      "base": { "machines_active": 12, "orders_b2c": 108, "orders_b2b": 13, "revenue": 2479, "cogs": 967, "opex": 485, "net_profit": 1027, "cumulative_cash": 15904 },
+      "bull": { "machines_active": 18, "orders_b2c": 155, "orders_b2b": 31, "revenue": 6950, "cogs": 2641, "opex": 1020, "net_profit": 3289, "cumulative_cash": 48080 }
+    },
+    {
+      "month": 31,
+      "bear": { "machines_active": 8, "orders_b2c": 76, "orders_b2b": 5, "revenue": 1247, "cogs": 499, "opex": 405, "net_profit": 343, "cumulative_cash": 2982 },
+      "base": { "machines_active": 12, "orders_b2c": 110, "orders_b2b": 13, "revenue": 2496, "cogs": 973, "opex": 490, "net_profit": 1033, "cumulative_cash": 16937 },
+      "bull": { "machines_active": 20, "orders_b2c": 158, "orders_b2b": 32, "revenue": 7207, "cogs": 2739, "opex": 1060, "net_profit": 3408, "cumulative_cash": 51488 }
+    },
+    {
+      "month": 32,
+      "bear": { "machines_active": 8, "orders_b2c": 77, "orders_b2b": 5, "revenue": 1256, "cogs": 502, "opex": 410, "net_profit": 344, "cumulative_cash": 3326 },
+      "base": { "machines_active": 12, "orders_b2c": 112, "orders_b2b": 13, "revenue": 2513, "cogs": 980, "opex": 490, "net_profit": 1043, "cumulative_cash": 17980 },
+      "bull": { "machines_active": 20, "orders_b2c": 160, "orders_b2b": 33, "revenue": 7424, "cogs": 2821, "opex": 1080, "net_profit": 3523, "cumulative_cash": 55011 }
+    },
+    {
+      "month": 33,
+      "bear": { "machines_active": 8, "orders_b2c": 78, "orders_b2b": 5, "revenue": 1264, "cogs": 506, "opex": 410, "net_profit": 348, "cumulative_cash": 3674 },
+      "base": { "machines_active": 12, "orders_b2c": 114, "orders_b2b": 14, "revenue": 2650, "cogs": 1034, "opex": 495, "net_profit": 1121, "cumulative_cash": 19101 },
+      "bull": { "machines_active": 20, "orders_b2c": 162, "orders_b2b": 34, "revenue": 7621, "cogs": 2896, "opex": 1100, "net_profit": 3625, "cumulative_cash": 58636 }
+    },
+    {
+      "month": 34,
+      "bear": { "machines_active": 8, "orders_b2c": 80, "orders_b2b": 5, "revenue": 1280, "cogs": 512, "opex": 415, "net_profit": 353, "cumulative_cash": 4027 },
+      "base": { "machines_active": 14, "orders_b2c": 116, "orders_b2b": 14, "revenue": 2667, "cogs": 1040, "opex": 500, "net_profit": 1127, "cumulative_cash": 20228 },
+      "bull": { "machines_active": 20, "orders_b2c": 165, "orders_b2b": 35, "revenue": 7898, "cogs": 3001, "opex": 1120, "net_profit": 3777, "cumulative_cash": 62413 }
+    },
+    {
+      "month": 35,
+      "bear": { "machines_active": 8, "orders_b2c": 80, "orders_b2b": 6, "revenue": 1400, "cogs": 560, "opex": 420, "net_profit": 420, "cumulative_cash": 4447 },
+      "base": { "machines_active": 14, "orders_b2c": 118, "orders_b2b": 15, "revenue": 2804, "cogs": 1094, "opex": 505, "net_profit": 1205, "cumulative_cash": 21433 },
+      "bull": { "machines_active": 20, "orders_b2c": 168, "orders_b2b": 36, "revenue": 8128, "cogs": 3089, "opex": 1140, "net_profit": 3899, "cumulative_cash": 66312 }
+    },
+    {
+      "month": 36,
+      "bear": { "machines_active": 8, "orders_b2c": 82, "orders_b2b": 6, "revenue": 1417, "cogs": 567, "opex": 420, "net_profit": 430, "cumulative_cash": 4877 },
+      "base": { "machines_active": 14, "orders_b2c": 120, "orders_b2b": 15, "revenue": 2820, "cogs": 1100, "opex": 510, "net_profit": 1210, "cumulative_cash": 22643 },
+      "bull": { "machines_active": 20, "orders_b2c": 170, "orders_b2b": 37, "revenue": 8365, "cogs": 3179, "opex": 1160, "net_profit": 4026, "cumulative_cash": 70338 }
+    }
+  ],
+
+  "year_summaries": {
+    "year_1": {
+      "bear":  { "total_revenue": 5183, "total_cogs": 2073, "total_opex": 3985, "total_net": -2875, "avg_margin_pct": 40.0 },
+      "base":  { "total_revenue": 11586, "total_cogs": 4521, "total_opex": 4380, "total_net": 2685, "avg_margin_pct": 61.0 },
+      "bull":  { "total_revenue": 19747, "total_cogs": 7504, "total_opex": 5350, "total_net": 6893, "avg_margin_pct": 62.0 }
+    },
+    "year_2": {
+      "bear":  { "total_revenue": 10929, "total_cogs": 4372, "total_opex": 4460, "total_net": 2097, "avg_margin_pct": 60.0 },
+      "base":  { "total_revenue": 22296, "total_cogs": 8696, "total_opex": 5330, "total_net": 8270, "avg_margin_pct": 61.0 },
+      "bull":  { "total_revenue": 55755, "total_cogs": 21191, "total_opex": 9440, "total_net": 25124, "avg_margin_pct": 62.0 }
+    },
+    "year_3": {
+      "bear":  { "total_revenue": 15027, "total_cogs": 6011, "total_opex": 4900, "total_net": 4116, "avg_margin_pct": 60.0 },
+      "base":  { "total_revenue": 31164, "total_cogs": 12154, "total_opex": 5850, "total_net": 13160, "avg_margin_pct": 61.0 },
+      "bull":  { "total_revenue": 90780, "total_cogs": 34504, "total_opex": 13020, "total_net": 43256, "avg_margin_pct": 62.0 }
+    }
+  },
+
+  "kpis": {
+    "break_even_month": {
+      "bear": 20,
+      "base": 5,
+      "bull": 1
+    },
+    "payback_period_months": {
+      "bear": 20,
+      "base": 5,
+      "bull": 2,
+      "note": "Month where cumulative_cash turns positive (recoups initial investment from operating cash flow)"
+    },
+    "irr_3years_pct": {
+      "bear": 18,
+      "base": 128,
+      "bull": 385,
+      "method": "Monthly cash flows annualized. Initial outflow = total_realistic (6200 EUR)"
+    },
+    "roi_12months_pct": {
+      "bear": -14.6,
+      "base": 39.9,
+      "bull": 117.9,
+      "formula": "(cumulative_cash_m12 / initial_investment) * 100"
+    },
+    "ltv_b2b_eur": {
+      "avg_monthly_value": 180,
+      "avg_retention_months": 18,
+      "ltv": 3240
+    },
+    "ltv_b2c_eur": {
+      "avg_order_value": 12.50,
+      "orders_per_year": 3.2,
+      "avg_retention_years": 1.5,
+      "ltv": 60
+    },
+    "cac_b2b_eur": {
+      "value": 45,
+      "method": "Direct outreach + sample prints + meeting costs"
+    },
+    "cac_b2c_eur": {
+      "value": 2.80,
+      "method": "Facebook/Shopee ads, avg CPM in Philippines market"
+    },
+    "ltv_to_cac_ratio": {
+      "b2b": 72.0,
+      "b2c": 21.4
+    }
+  },
+
+  "exit_options": [
+    {
+      "option": "Business Sale (Asset + Goodwill)",
+      "timing": "Year 3-4",
+      "mechanism": "Sell operating business to local entrepreneur or regional printing company. Valuation based on 3-5x trailing annual net profit.",
+      "estimated_valuation_eur": { "low": 15000, "high": 60000 },
+      "probability": "High",
+      "prerequisites": ["Documented SOPs", "Transferable supplier relationships", "Consistent 6+ month profitability"]
+    },
+    {
+      "option": "Franchise Model",
+      "timing": "Year 2-3",
+      "mechanism": "License the PrintDispatch brand, automation stack (Make.com workflows), and SOPs to operators in other Philippine cities (Cebu, Davao, Clark). Franchise fee + royalty on revenue.",
+      "estimated_valuation_eur": { "low": 25000, "high": 120000 },
+      "probability": "Medium",
+      "prerequisites": ["Proven unit economics in 1 location", "Documented automation playbook", "Brand recognition in target market"]
+    },
+    {
+      "option": "SaaS Spin-off (PrintDispatch OS)",
+      "timing": "Year 3-5",
+      "mechanism": "Productize the order management, quoting, and dispatch automation into a standalone SaaS for other 3D print farms. Subscription model targeting SEA market.",
+      "estimated_valuation_eur": { "low": 50000, "high": 500000 },
+      "probability": "Medium-Low",
+      "prerequisites": ["Software rebuilt as multi-tenant platform", "10+ beta customers", "Seed funding or bootstrapped dev team"]
+    },
+    {
+      "option": "Strategic Acquisition",
+      "timing": "Year 3-5",
+      "mechanism": "Acquisition by larger manufacturing services company (e.g., Xometry, Protolabs, or regional player like Creality/Bambu expanding into services). Valuation at 4-8x revenue.",
+      "estimated_valuation_eur": { "low": 80000, "high": 400000 },
+      "probability": "Low-Medium",
+      "prerequisites": ["Significant B2B revenue", "Naval/industrial contracts as moat", "Proprietary process know-how"]
+    },
+    {
+      "option": "IPO / Public Listing",
+      "timing": "Year 7-10",
+      "mechanism": "List on PSE (Philippine Stock Exchange) small board or merge into a SPAC. Requires significant scale with multiple locations and diversified revenue.",
+      "estimated_valuation_eur": { "low": 500000, "high": 5000000 },
+      "probability": "Very Low",
+      "prerequisites": ["Multi-city operations", "Annual revenue exceeding 500K EUR", "Audited financials for 3+ years", "Strong governance structure"]
+    }
+  ],
+
+  "assumptions": {
+    "fx_rate_stability": "Model assumes EUR/PHP stays within 58-66 range. Philippine peso depreciation benefits EUR-denominated returns.",
+    "machine_depreciation": "FDM printers depreciated over 3 years (straight-line). Residual value ~10%.",
+    "tax_rate": "Philippine OPC income tax: 20% on net taxable income up to 5M PHP, 25% above. First 3 years likely under threshold. Model shows pre-tax figures.",
+    "rent": "Home-based operation assumed for Year 1. Co-working/warehouse from Month 13+ at ~150 EUR/mo included in opex.",
+    "scaling_capex": "Bull scenario assumes reinvestment of profits into additional printers. Each new A1 Mini+AMS unit = ~350 EUR, P1S = ~800 EUR.",
+    "seasonality": "Christmas season (Oct-Dec) typically +20-30% for B2C in Philippines. Not explicitly modeled but partially reflected in Q4 upticks.",
+    "b2b_contract_size": "Average B2B client generates 120-220 EUR/month in recurring orders. Naval/industrial clients can reach 400-600 EUR/month."
+  }
+}
